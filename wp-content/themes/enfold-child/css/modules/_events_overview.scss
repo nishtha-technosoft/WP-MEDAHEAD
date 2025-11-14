@@ -1,0 +1,115 @@
+
+/*
+ * modules/_events_overview.scss
+ * Events Lisitng
+ */
+
+// Wrapper(s)
+// .tribe-common--breakpoint-medium
+.tribe-events--filter-bar-vertical.tribe-common--breakpoint-medium .tribe-events-l-container,
+.tribe-events .tribe-events-l-container,
+.tribe-common--breakpoint-medium.tribe-events .tribe-events-l-container
+{
+	// min-height: 700px;
+	padding: 0;
+	//padding-bottom: var(--tec-spacer-3);
+	// padding-top: var(--tec-spacer-3);
+}
+
+
+// Veranstaltungen
+.tribe-events.tribe-events-view
+{
+	// Foto View
+	.tribe-events-photo-event-wrap {
+		min-height: 240px;
+		background: #f8f8f8;
+		border: 1px solid #eee;
+		border-bottom: 1px solid #ddd;
+		&:hover {
+			box-shadow: 0 0 10px rgba(0, 0, 0, .1);
+		}
+		// Image, set max height because the default image is too high
+		.tribe-events-pro-photo__event-featured-image
+		{
+			max-height: 116px;
+		}
+		// Date, Underneath the Image, TBD
+		.tribe-events-pro-photo__event-featured-image-date-tag
+		{
+			padding: var(--tec-spacer-2);
+			.tribe-events-pro-photo__event-featured-image-date-tag-daynum
+			{
+				font-size:unset;
+				color: unset;
+				font-weight: var(--tec-font-weight-regular);
+			}
+		}
+		// Wrapper for Details, beneath the Image
+		.tribe-events-pro-photo__event-details-wrapper
+		{
+			padding: 0 var(--tec-spacer-3) var(--tec-spacer-3) var(--tec-spacer-3);
+		}
+		// Event Title
+		.tribe-events-pro-photo__event-title
+		{
+			color: var(--tec-color-button-primary);
+			border-bottom: 1px solid #e1e1e1;
+			margin-bottom: var(--tec-spacer-3);
+			padding-bottom: var(--tec-spacer-4);
+		}
+	}
+	// Hide the Button "Kalender abonnieren" in Overview
+	.tribe-events-c-subscribe-dropdown__container
+	{
+		display: none;
+		visibility: hidden;
+	}
+
+} // .tribe-events
+
+
+.tribe-common--breakpoint-medium.tribe-events-pro .tribe-events-pro-photo__event {
+	width: var(--tec-grid-width-1-of-4);
+}
+
+
+// Header: contains search and Filters
+.tribe-events-header
+{
+	// Search Input
+	.tribe-events-c-search__input-group {}
+	// Search Button
+	.tribe-events-c-search__button
+	{
+		margin-right: var(--tec-spacer-3);
+	}
+	// Hide the Filter: Foto
+	.tribe-events-c-events-bar__views{
+		display: none;
+		visibility: hidden;
+	}
+	// Filter Toggle
+	.tribe-events-c-events-bar__filter-button-container{
+		display: none;
+		visibility: hidden;
+	}
+}
+
+// No Outline for the Filters etc.
+.tribe-filter-bar .tribe-filter-bar-c-filter--accordion .tribe-filter-bar-c-filter__toggle:focus, .tribe-filter-bar .tribe-filter-bar-c-filter--accordion button.tribe-filter-bar-c-filter__toggle:focus, .tribe-filter-bar .tribe-filter-bar-c-filter__toggle:focus, .tribe-filter-bar button.tribe-filter-bar-c-filter__toggle:focus {
+	outline: none;
+}
+.tribe-events button.tribe-events-c-top-bar__datepicker-button:focus {
+	outline: none;
+}
+
+
+
+
+
+// Related Events
+.tribe-events-single ul.tribe-related-events li .tribe-related-events-thumbnail a
+{
+	padding-top: 40%;
+}

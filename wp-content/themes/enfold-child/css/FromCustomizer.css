@@ -1,0 +1,443 @@
+@import url('/wp-content/themes/custom.css');
+
+#tribe-events-content a, .tribe-events-event-meta a {
+    /*	color: #EC6708;*/
+}
+form.anmelde_formular input.gform_button {
+    background-color: #ec6708 !important;
+    border-color: none !important;
+}
+
+/* Ausblenden Anmeldung */
+#execphp-2 .execphpwidget, .postid-48711 .execphpwidget, .postid-48735 .execphpwidget, .postid-48983 .execphpwidget, .postid-48782 .execphpwidget, .postid-49456 .execphpwidget, .postid-49793
+.execphpwidget, .postid-49203
+.execphpwidget, .postid-50046
+.execphpwidget, .postid-47498
+.execphpwidget, .postid-43962
+.execphpwidget, .postid-42326
+.execphpwidget, .postid-45845
+.execphpwidget, .postid-45850
+.execphpwidget, .postid-45853
+.execphpwidget, .postid-45856
+.execphpwidget, .postid-45859
+.execphpwidget, .postid-45862
+.execphpwidget, .postid-45865
+.execphpwidget, .postid-45456
+.execphpwidget, .postid-47308
+.execphpwidget, .postid-31004
+.execphpwidget, .postid-47513
+.execphpwidget, .postid-47231
+.execphpwidget, .postid-47259
+.execphpwidget, .postid-46377
+.execphpwidget, .postid-45842
+.execphpwidget, .postid-43885
+.execphpwidget, .postid-48932
+.execphpwidget, .postid-13072
+.execphpwidget, .postid-48698
+.execphpwidget, .postid-48663
+.execphpwidget, .postid-47703
+.execphpwidget, .postid-39957
+.execphpwidget, .postid-51080
+.execphpwidget, .postid-51417
+.execphpwidget, .postid-50555
+.execphpwidget, .postid-50058
+.execphpwidget, .postid-50058
+.execphpwidget, .postid-50445
+.execphpwidget, .postid-51650
+.execphpwidget, .postid-51633
+.execphpwidget, .postid-51669
+.execphpwidget, .postid-51778
+.execphpwidget, .postid-52129
+.execphpwidget, .postid-51289
+.execphpwidget, .postid-52839
+.execphpwidget, .postid-52889
+.execphpwidget, .postid-53248
+.execphpwidget, .postid-53267
+.execphpwidget, .postid-53272
+.execphpwidget, .postid-52227
+.execphpwidget, .postid-55405
+.execphpwidget, .postid-55481
+.execphpwidget, .postid-55876
+.execphpwidget, .postid-56399
+.execphpwidget, .postid-56696
+.execphpwidget, .postid-49497
+.execphpwidget, .postid-57319
+.execphpwidget, .postid-55108
+.execphpwidget, .postid-57545
+.execphpwidget, .postid-54738
+.execphpwidget, .postid-57607
+.execphpwidget, .postid-57614
+.execphpwidget, .postid-58175
+.execphpwidget, .postid-58201
+.execphpwidget, .postid-57592
+.execphpwidget, .postid-58354
+.execphpwidget, .postid-54955
+.execphpwidget, .postid-58794
+.execphpwidget, .postid-54739
+.execphpwidget, .postid-15404
+.execphpwidget, .postid-16430
+.execphpwidget, .postid-59171
+.execphpwidget, .postid-59616
+.execphpwidget, .postid-59855
+.execphpwidget, .postid-60657
+.execphpwidget, .postid-60946
+.execphpwidget, .postid-60932
+.execphpwidget, .postid-60659
+.execphpwidget, .postid-61128
+.execphpwidget, .postid-59514
+.execphpwidget, .postid-61426
+.execphpwidget, .postid-59968
+.execphpwidget, .postid-50062
+.execphpwidget, .postid-63404
+.execphpwidget, .postid-63039
+.execphpwidget, .postid-64560
+.execphpwidget, .postid-49069
+.execphpwidget, .postid-64202
+.execphpwidget, .postid-65258
+.execphpwidget, .postid-50455
+.execphpwidget, .postid-50450
+.execphpwidget, .postid-65775
+.execphpwidget, .postid-65114
+.execphpwidget, .postid-66146
+.execphpwidget, .postid-61563
+.execphpwidget, .postid-66571
+.execphpwidget, .postid-66696
+.execphpwidget, .postid-66731
+.execphpwidget, .postid-67223
+.execphpwidget, .postid-61585
+.execphpwidget, .postid-67346
+.execphpwidget, .postid-67386
+.execphpwidget, .postid-67412
+.execphpwidget, .postid-66511
+.execphpwidget, .postid-67439
+.execphpwidget, .postid-67042
+.execphpwidget, .postid-67850
+.execphpwidget, .postid-67973
+.execphpwidget, .postid-68075
+.execphpwidget, .postid-68239
+.execphpwidget, .postid-68529
+.execphpwidget, .postid-68619
+.execphpwidget, .postid-68712
+.execphpwidget, .postid-68844
+.execphpwidget, .postid-69468
+.execphpwidget, .postid-69063
+.execphpwidget, .postid-68804
+.execphpwidget, .postid-69294
+.execphpwidget, .postid-69753
+.execphpwidget, .postid-69121
+.execphpwidget, .postid-70453
+.execphpwidget, .postid-71354
+.execphpwidget, .postid-71024
+.execphpwidget, .postid-71585
+.execphpwidget, .postid-71989
+.execphpwidget, .postid-71273
+.execphpwidget, .postid-72276
+.execphpwidget, .postid-72243
+.execphpwidget, .postid-72858
+.execphpwidget, .postid-73514
+.execphpwidget, .postid-73576
+.execphpwidget, .postid-73920
+.execphpwidget, .postid-70676
+.execphpwidget, .postid-74005
+.execphpwidget, .postid-74057
+.execphpwidget, .postid-73971
+.execphpwidget, .postid-74133
+.execphpwidget, .postid-74496
+.execphpwidget, .postid-75069
+.execphpwidget, .postid-75359
+.execphpwidget, .postid-75512
+.execphpwidget
+{
+    display: none;
+}
+
+.postid-52498 nav.main_menu ul#avia-menu {
+    display: none;
+}
+.postid-52498 h2.entry-title {
+    color: rgb(79,175,68);
+}
+.postid-52498 #custom_html-4 {
+    display: none;
+}
+
+.single-tribe_events .tribe-events-cal-links {
+    display: none;
+}
+
+a.ls-layer img {
+    display:block !important;
+    max-width:100%;
+}
+
+@media(max-width:1024px) {
+    h2.tribe-events-page-title {
+        font-size:18px;
+    }
+}
+
+@media(max-width:767px) {
+    .bdo-banner h2 {
+        font-size:20px;
+    }
+
+    .bdo-banner .av_one_third {
+        display:flex;
+        align-items: center;
+
+    }
+
+
+
+    .bdo-banner .hr {
+        display:none;
+    }
+}
+.bdo-banner .hr {
+    visibility:hidden;
+}
+
+.postit .image-overlay {
+    display: none !important;
+}
+
+/*FILTER-BAR*/
+button.tribe_events_filters_toggle {
+    color:#EC6708;
+}
+
+#tribe_events_filters_wrapper {
+    margin-bottom:50px !important ;
+}
+.tribe_events_filters_show_filters{
+    text-align:left;
+}
+
+#media_image-3 {
+    margin-bottom:0 !important;
+}
+
+/*SPONSORENSEITEN*/
+.sponsors .slide-entry-wrap {
+    display:flex;
+    align-items:center;
+}
+
+.sponsors .slide-entry {
+    margin-right:20px
+}
+
+.sponsors .slide-entry:last-child {
+    margin-right:0px;
+}
+
+.sponsors .slide-entry-wrap img {
+    max-height:80px
+}
+
+/* NEWSLETTER ANMELDUNG UNTEHALB EVENTS */
+.tribe-events-after-html .nl {
+    background-color:#ec6708;
+    padding:8px 15px;
+    color:#fff;
+    text-align:center;
+}
+
+.tribe-events-after-html .nl a {
+    color:#fff !important;
+}
+
+.tribe-events-after-html .nl p {
+    font-size:15px !important;
+}
+
+@media(max-width:767px){
+    .tribe-events-after-html .nl p {
+        font-size:12px !important;
+    }
+}
+
+/* EXPORT BUTTON AUSBLENDEN */
+#tribe-events-footer + a.tribe-events-button {
+    display:none !important;
+}
+
+/* EVENT LIST */
+#tribe-events-photo-events {
+    display:flex !important;
+    height:auto !important;
+    flex-wrap:wrap;
+    justify-content: center;
+}
+
+#tribe-events-photo-events .tribe-events-photo-grid-sizer {
+    display:none;
+}
+
+#tribe-events-photo-events .type-tribe_events {
+    position:static !important;
+    width: 33%;
+    padding:10px !important
+}
+
+.tribe-events-photo-event-wrap {
+    display:flex;
+    flex-direction:column;
+    height:100%;
+}
+
+@media(max-width:1024px){
+    #tribe-events-photo-events .type-tribe_events {
+        width: 50% !important;
+    }
+    .tribe-events-list .tribe-event-schedule-details {
+        margin-bottom: 0;
+        padding: 0 !important;
+    }
+
+    .post-type-archive-tribe_events #tribe-events {
+        padding:0;
+    }
+}
+
+@media(max-width:600px){
+    #tribe-events-photo-events .type-tribe_events {
+        width: 100% !important;
+    }
+
+}
+
+/* EVENT-PAGINATION NACH UNTEN */
+.tribe-events-photo {
+    display:flex;
+    flex-direction:column;
+}
+#tribe-events-header {
+    order:3
+}
+
+/*FORMULAR SUMMIT 22 PATIENTENFALL*/
+#gform_227 label {
+    font-size:14px;
+}
+
+@media(min-width:768px){
+    .menu .mobile-only {
+        display:none
+    }
+}
+
+/*FIX FÜR Oncology Days 2023*/
+
+
+.postid-81215 h3 + p {
+    display:none !important;
+}
+
+/*FIX NL-ANMELDUNG*/
+.page-id-184 h1,.page-id-184 h2, .page-id-184 h3, .page-id-184 h4, .page-id-184 p, .page-id-184 label {
+    color:#878787 !important;
+}
+
+
+/*FOOTER*/
+@media(min-width: 768px){
+    #footer .container > div:first-child {
+        width: 50%;
+    }
+
+    #footer div .av_one_half{
+        margin-left:0;
+    }
+
+    #footer #text-2{
+        display:flex;
+        justify-content:flex-end;
+        flex-wrap:wrap;
+    }
+    #block-3{
+        margin-left:-100% !important;
+    }
+}
+
+
+
+.logo-footer {
+    display:flex !important;
+    flex-wrap:wrap;
+    margin-top:50px;
+}
+
+.logo-footer-left, .logo-footer-right{
+    width:50%;
+    display:flex;
+    align-items:center;
+}
+
+.logo-footer-left a:first-child img{
+    padding-right:8%
+}
+
+
+
+.logo-footer-right{
+    padding-left:10%
+}
+
+.logo-footer-right img{
+    padding-left:20%
+}
+
+
+.logo-footer img{
+    max-width:100%;
+    height:auto !important;
+}
+
+.logo-footer-left > img{
+    width:50%;
+    height:auto !important
+}
+
+@media(max-width: 767px){
+    .logo-footer-left, .logo-footer-right{
+        width:100%;
+        justify-content:center;
+    }
+
+    .logo-footer-right{
+        padding-left:0%;
+        padding-top:15px;
+    }
+    .logo-footer-right img{
+        padding:0 15px;
+        max-width:130px
+    }
+
+    #footer #block-3, #footer #text-2, #footer #text-5{
+        margin:0;
+        display:flex;
+        justify-content:center;
+    }
+
+    #footer #block-2{
+        display:none;
+    }
+}
+
+@media(max-width: 600px){
+    .logo-footer-left, .logo-footer-right{
+        flex-wrap:wrap;
+    }
+
+    .logo-footer-left a, .logo-footer-right a{
+        width:50%;
+        margin-bottom:10px;
+        text-align:center;
+    }
+
+    .logo-footer-left > img{
+        margin:auto;
+        max-width:100px;
+    }
+}

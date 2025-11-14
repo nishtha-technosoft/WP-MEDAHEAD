@@ -1,0 +1,33 @@
+# Ignore everything by default
+*
+
+# But track .gitignore itself
+!.gitignore
+
+# But track the wp-content directory structure
+!wp-content/
+
+# Ignore everything in wp-content except themes
+wp-content/*
+!wp-content/themes/
+
+# Track everything in themes
+!wp-content/themes/**
+
+# Ignore node_modules if present in themes
+wp-content/themes/**/node_modules/
+
+# Ignore common development files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
+*.sql
+*.sqlite
+
+# Ignore wp-config.php (contains sensitive info)
+wp-config.php
+
+# Ignore .htaccess
+.htaccess

@@ -1,0 +1,95 @@
+<?php
+
+/*
+* Add your own functions here. You can also copy some of the theme functions into this file. 
+* Wordpress will use those functions instead of the original functions then.
+*/
+
+
+/* Gravity Forms für Editoren */
+function add_grav_forms(){
+    $role = get_role('editor');
+    $role->add_cap('gform_full_access');
+}
+add_action('admin_init','add_grav_forms');
+
+
+add_action( 'ava_main_header', 'enfold_customization_header_widget_area' );
+function enfold_customization_header_widget_area() {
+	dynamic_sidebar( 'header' );
+}
+
+/* Keine Beiträge erstellen durch Gravity Forms */
+add_filter( 'gform_disable_post_creation', 'disable_post_creation', 10, 3 );
+function disable_post_creation( $is_disabled, $form, $entry ) {
+    return true;
+}
+
+/* Textänderung für PW-geschützte Seiten */
+add_filter( 'gettext', 'pix_filter_gettext', 10, 3 );
+function pix_filter_gettext( $translated, $original, $domain ) {
+  
+    if ( $translated == "Dieser Inhalt ist passwortgeschützt. Um ihn anzuschauen, gib dein Passwort bitte unten ein:" ) {
+        $translated = "Dieser Inhalt ist passwortgeschützt. Um ihn anzuzeigen, geben Sie bitte unten Ihr Passwort ein:";
+    }
+
+    return $translated;
+}
+
+add_filter('tribe_get_events_title', 'my_get_events_title');
+function my_get_events_title($title) {
+if( tribe_is_event() && !tribe_is_day() && !is_single() ) { // The Main Events List
+	return 'Aktuelle Veranstaltungen';
+} 
+}
+
+
+// Changes the text labels for Google Calendar and iCal buttons on a single event page
+//remove_action( 'tribe_events_single_event_after_the_content', array( tribe( 'tec.iCal' ), 'single_event_links' ) );
+if ( function_exists('tribe') ) {
+    remove_action( 'tribe_events_single_event_after_the_content', array( tribe( 'tec.iCal' ), 'single_event_links' ) );
+}
+
+add_action( 'tribe_events_single_event_after_the_content', 'customized_tribe_single_event_links', 1 );
+
+function customized_tribe_single_event_links() {
+ 
+  if ( is_single() && post_password_required() ) {
+    return;
+  }
+ 
+  echo '<div class="tribe-events-cal-links">';
+  echo '<a class="tribe-events-gcal tribe-events-button" href="' . tribe_get_gcal_link() . '" onclick="__gaTracker(\'send\', \'event\', \'Kalender\', \'Google Kalender\');" title="+ Zu Google Kalender hinzuf&uuml;gen">+ Zu Google Kalender hinzuf&uuml;gen </a>';
+  echo '<a class="tribe-events-ical tribe-events-button" href="' . tribe_get_single_ical_link() . '" onclick="__gaTracker(\'send\', \'event\', \'Kalender\', \'iCal\');">+ Exportiere iCal </a>';
+  echo '</div>';
+}
+
+
+
+add_filter('wpseo_title','my_custom_seotitles');
+function my_custom_seotitles($title) {
+        global $wp_query; 
+if(  tribe_is_photo() && !is_tax() ) { // Photo View Page
+	return 'Fortbildungskalender | Medahead Fortbildung';
+    } 
+}
+
+function modify_user_contact_methods( $user_contact ) {
+	// Add user contact methods
+	$user_contact['oak']   = __( 'ÖÄK-Nummer' );
+	return $user_contact;
+}
+add_filter( 'user_contactmethods', 'modify_user_contact_methods' );
+
+function wpb_sender_email( $original_email_address ) {
+    return 'office@medahead.at';
+}
+ 
+// Function to change sender name
+function wpb_sender_name( $original_email_from ) {
+    return 'MEDahead';
+}
+ 
+// Hooking up our functions to WordPress filters 
+add_filter( 'wp_mail_from', 'wpb_sender_email' );
+add_filter( 'wp_mail_from_name', 'wpb_sender_name' );

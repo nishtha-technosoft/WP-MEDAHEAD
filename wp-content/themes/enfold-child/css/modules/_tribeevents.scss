@@ -1,0 +1,324 @@
+
+// Layout Container
+
+// Deprecated
+
+.tribe-events-single-event-description img {
+//	display: none !important;
+}
+
+// Veranstaltungen
+.tribe-events.tribe-events-view
+{
+
+	// Events Header
+	.tribe-events-header
+	{
+		&.tribe-events-header--has-event-search
+		{
+			.tribe-events-c-events-bar__search-container {
+				max-width: 50%;
+			}
+			// Search Bar Input Field
+			.tribe-common-form-control-text.tribe-events-c-search__input-control
+			{
+				background-color: var(--darkgrey);
+				margin-right: var(--tec-spacer-3); // 	--tec-spacer-3: 16px;
+			}
+			.tribe-events-c-search__input,
+			#tribe-events-events-bar-keyword
+			{
+				background-color: transparent;
+			}
+			// Search Button
+			.tribe-common-c-btn.tribe-events-c-search__button
+			{
+				// border: 1px solid red;
+				padding: var(--tec-spacer-2) var(--tec-spacer-3);
+			}
+			// Views Dropdown
+			.tribe-events-c-view-selector
+			{
+				display: none;
+			}
+		}
+		// Date Picker
+		.tribe-events-c-top-bar__datepicker-time
+		{
+			span{
+				text-decoration: underline;
+			}
+		}
+	} // Events header
+
+	// Events Filter
+	.tribe-filter-bar
+	{
+		.tribe-filter-bar-c-filter__toggle
+		{
+			&:focus{
+				outline-style: none;
+				box-shadow: none;
+				border-color: transparent;
+			}
+		}
+	}
+
+	.tribe-events-filters-content {
+		background: #eaeaea;
+		border: 1px solid #eaeaea;
+	}
+
+	/**/
+	.tribe-common .tribe-common-g-row--gutters{
+		padding-left: 10px !important;
+		padding-right: 10px !important;
+	}
+
+	.tribe-filter-bar__form{
+		background: #eaeaea !important;
+	}
+
+	.tribe-filter-bar .tribe-filter-bar-c-dropdown .select2-dropdown {
+		margin-right: -200px;
+		padding-left: 5px;
+		background-color: #fff;
+		margin-left: 5px;
+		max-width: 96%;
+	}
+	.tribe-filter-bar-c-filter__toggle-wrapper{
+		padding-left:5px !important ;
+		padding-right: 5px !important;
+	}
+	.breakpoint-medium .tribe-filter-bar--vertical.tribe-filter-bar {
+		margin-right: 22px !important;
+		width: 300px !important;
+	}
+
+	.tribe-common--breakpoint-medium.tribe-common .tribe-common-g-row--gutters>.tribe-common-g-col {
+		padding-left: 10px !important;
+		padding-right: 10px !important;
+	}
+	.tribe-events--filter-bar-vertical.tribe-common--breakpoint-medium .tribe-events-l-container .tribe-filter-bar--open~.tribe-events-pro-photo{
+		width: calc(100% - 350px) !important;
+	}
+
+	.tribe-common--breakpoint-medium .tribe-filter-bar--vertical.tribe-filter-bar {
+		margin-right: var(--tec-grid-gutter-small);
+		width: 300px  !important;
+	}
+	.tribe-common--breakpoint-medium .tribe-filter-bar--vertical.tribe-filter-bar .tribe-filter-bar__form-heading {
+		clip: auto;
+		height: auto;
+		margin: 0;
+		position: static;
+		width: auto;
+		padding: 12px 0 var(--tec-spacer-2) 20px;
+	}
+
+	.tribe-filter-bar .tribe-filter-bar-c-filter {
+		border-bottom: 25px solid var(--tec-color-border-secondary) !important;
+		margin: 2px;
+		background: #f5f5f5;
+	}
+
+	.tribe-filter-bar .tribe-filter-bar-c-dropdown .select2-search {
+		margin: var(--tec-spacer-1) 0 var(--tec-spacer-2);
+		margin-left: -5px;
+
+	}
+	#top.tribe-theme-enfold .tribe-filter-bar .tribe-filter-bar-c-dropdown .select2-search__field {
+		/*border-radius: 8px;*/
+		padding: 0 0 5px 0 !important;
+	}
+
+	.dropdown-wrapper .select2-dropdown .select2-dropdown--below #top .select2-search {
+		padding: 0 !important;
+		padding-bottom: 10px !important;
+		border-bottom-style: solid;
+		border-bottom-width: 1px;
+	}
+
+
+	.no-focusborder:focus {
+		outline-style: none;
+		box-shadow: none;
+		border-color: transparent;
+	}
+	// Foto View
+	.tribe-events-photo-event-wrap {
+		min-height: 240px;
+		background: #f8f8f8;
+		&:hover {
+			box-shadow: 0 0 10px rgba(0, 0, 0, .1);
+		}
+	}
+} // .tribe-events
+
+// Buy Button
+.event-tickets .tribe-tickets__tickets-buy.tribe-common-c-btn:active {
+	background-color: $base-color ;
+	// padding: 11px 14px !important;
+	///width: auto;
+	opacity: .75 ;
+}
+.event-tickets .tribe-tickets__tickets-buy.tribe-common-c-btn:hover {
+	opacity: 0.75;
+}
+// Quantity of Tickets
+#top input[type="number"] {
+	padding: 4px 3px ;
+}
+
+.event-tickets .tribe-tickets__tickets-item-quantity button:focus {
+	outline:darkgrey ;
+}
+
+.event-tickets .tribe-tickets__tickets-item-quantity-number {
+	width: 58px ;
+}
+
+// Buttons
+.tribe-common a.tribe-common-c-btn--small,
+.tribe-common button.tribe-common-c-btn,
+.tribe-common button.tribe-common-c-btn--small,
+.tribe-common input[type="button"].tribe-common-c-btn--small,
+.tribe-common input[type="submit"].tribe-common-c-btn--small
+{
+	background-color: $base-color ;
+	width: auto;
+}
+// Reset the growing padding effect, argh
+.tribe-common .tribe-common-c-btn:focus,
+.tribe-common .tribe-common-c-btn:hover,
+.tribe-common a.tribe-common-c-btn:focus,
+.tribe-common a.tribe-common-c-btn:hover,
+.tribe-common button.tribe-common-c-btn:focus,
+.tribe-common button.tribe-common-c-btn:hover
+{
+	padding: 11px 14px;
+}
+
+
+// iCal Links
+.tribe-events-c-subscribe-dropdown__container
+{
+	width: 50%;
+}
+.tribe-events-cal-links
+{
+	.tribe-events-button
+	{
+		&.tribe-events-gcal
+		{}
+		&.tribe-events-ical
+		{}
+	}
+}
+
+
+#tribe-events-content
+{
+	margin-bottom: 48px ;
+	padding: 2px 0;
+	position: relative;
+	&.tribe-events-single
+	{
+		padding: 20px;
+	}
+}
+
+/**#tribe-events-content a, .tribe-events-event-meta a {
+	color: #fff;
+}*/
+#tribe-events-content a, .tribe-events-event-meta a {
+	// color: #EC6708;
+}
+
+
+	// Birthday Fields in Modal Dialog
+#top.tribe-theme-enfold .tribe-modal__wrapper--ar
+{
+	.error
+	{
+		color: var(--tec-color-icon-error);
+	}
+	label span.tribe-required
+	{
+		color: var(--tec-color-icon-error);
+	}
+	.tribe-common-form-control-text__input
+	{
+		padding: var(--tec-spacer-0) var(--tec-spacer-6) var(--tec-spacer-0) 0;
+	}
+
+	// Meta Information for Atendees for a Ticket
+	.tribe-tickets__attendee-tickets
+	{
+		.tribe-tickets__attendee-tickets-item--has-required-meta
+		{
+			display: flex;
+			flex-wrap: wrap;
+		}
+		.tribe-tickets__attendee-tickets-item-header
+		{
+			order: 0;
+			width: 100%;
+		}
+		.tribe-tickets__form-field
+		{
+			width: 100%;
+			order: 3;
+		}
+		.field-vorname
+		{
+			order: 1;
+			width: 50%;
+			// margin-right: 10px;
+			padding-right: 10px;
+		}
+		.tribe-tickets__iac-field--name
+		{
+			order: 2;
+			width: 50%;
+		}
+	}
+
+	.tribe-tickets__form-field--birth
+	{
+		.tribe-tickets__form-field-input-wrapper
+		{
+			display: flex;
+			flex-wrap: wrap;
+		}
+		.error
+		{
+			width: 100%;
+			order: 3;
+		}
+		.tribe-common-form-control-text__input
+		{
+			width: 30%;
+			margin-right: 10px;
+		}
+		.tribe-tickets__form-field--birth-month
+		{
+			order: 1;
+		}
+		.tribe-tickets__form-field--birth-day
+		{
+			order: 0;
+		}
+		.tribe-tickets__form-field--birth-year
+		{
+			order: 2;
+		}
+	}
+}
+
+
+// From Customizer
+
+#tribe-events-content a, .tribe-events-event-meta a {
+	/*	color: #EC6708;*/
+}

@@ -1,0 +1,118 @@
+
+/*
+ * modules/_events_single.scss
+ * Single Event View
+ */
+
+//ffs
+#top.single-tribe_events #wrap_all .main_color .tribe-events-event-meta a
+{
+	color: var(--tec-color-accent-primary);
+	&.tribe-common-c-btn
+	{
+		background-color: transparent;
+		padding: 11px 20px;
+		width: 100%;
+		&:hover
+		{
+			border:1px solid var(--tec-color-accent-primary-hover);
+			background-color: var(--tec-color-accent-primary-hover);
+			color: $white;
+		}
+	}
+}
+// body class
+.single-tribe_events
+{
+	// Do not break Details Labels
+	.tribe-events-event-meta dd, .tribe-events-event-meta dt
+	{
+		word-break: unset;
+	}
+
+	a {
+		text-decoration: underline;
+		color: var(--tec-color-accent-primary);
+	}
+	// Left: Details
+	.tribe-events-event-meta
+	{
+		// Location
+		.tribe-events-meta-group-venue
+		{}
+		 a:visited {
+			color: var(--tec-color-link-accent);
+		}
+	}
+	// Downloads
+	.tribe-events-meta-group-downloads
+	{
+		width: 100%;
+		a{
+			font-weight: var(--tec-font-weight-regular);
+			// text-decoration: underline;
+			// background-color: var(--tec-color-accent-primary-hover);
+			border: 1px solid var(--tec-color-accent-primary-hover);
+			display: block;
+		}
+		dt {
+			width: 100%;
+		}
+	}
+
+	// Hide: Weitere Angaben Headline
+	.tribe-events-meta-group-other
+	{
+		h2.tribe-events-single-section-title {
+			display: none;
+		}
+	}
+	// Subscribe to Calendar
+	.tribe_subscribe
+	{
+		order: 3;
+		// text-align: right;
+		.tribe-events-c-subscribe-dropdown__container
+		{
+			margin: 0 0 0 auto;
+		}
+		.tribe-events-c-subscribe-dropdown__container,
+		.tribe-events-c-subscribe-dropdown__button
+		{
+			width: fit-content;
+		}
+		.tribe-events-c-subscribe-dropdown__list {
+			position: absolute;
+		}
+		.tribe-events-c-subscribe-dropdown {
+			margin: 0 0 var(--tec-spacer-3);
+		}
+	}
+
+	// Right: Content
+
+	// Related Events Container
+	.tribe_events_related
+	{
+		padding-right: var(--tec-spacer-3);
+	}
+	// RSVP
+	.tribe-tickets__rsvp-wrapper{
+		margin-bottom: var(--tec-spacer-3);
+	}
+
+}
+
+// Remove Border from Rightside Container for Details etc
+#top.tribe-theme-enfold.single-tribe_events  .tribe-events-single  .av-single-event-meta-bar-inner {
+	border: 0;
+}
+
+
+
+// Header
+// Search in Events
+.tribe-common--breakpoint-medium.tribe-events .tribe-events-c-events-bar--border
+{
+	margin-bottom: var(--tec-spacer-5);
+}

@@ -1,0 +1,181 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-10-14 11:32+0000\n"
+"PO-Revision-Date: 2025-06-17 12:32+0000\n"
+"Last-Translator: \n"
+"Language-Team: Deutsch\n"
+"Language: de_DE\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Loco-Version: 2.6.11; wp-6.5.3"
+
+#: config-events-calendar/views/single-event-no-mobile.php:32
+#: config-events-calendar/views/single-event.php:22
+msgid "&laquo; All Events"
+msgstr "&laquo; Alle Veranstaltungen"
+
+#: tribe-events/tickets/orders.php:121
+msgid "All Your Reservations"
+msgstr "Alle Reservierungen"
+
+#: tribe-events/modules/meta/details.php:179
+#| msgid "Cost"
+msgid "Cost:"
+msgstr "Eintritt:"
+
+#: functions/EventSeries.php:112 tribe-events/modules/meta/details.php:115
+#: tribe-events/modules/meta/details.php:151
+msgid "Date:"
+msgstr "Datum:"
+
+#: tribe-events/modules/meta/details.php:223
+msgid "DFP Punkte "
+msgstr "DFP Punkte "
+
+#: functions/EventSeries.php:181
+#| msgid "Event Location"
+msgid "Event Location:"
+msgstr "Veranstaltungsort:"
+
+#: config-events-calendar/views/single-event.php:151
+msgid "Event Navigation"
+msgstr "Veranstaltungs Navigation"
+
+#: functions/registration/MedaheadRegistration.php:207
+msgid "First name"
+msgstr "Vorname"
+
+#: tribe/events-pro/v2/photo/nav/next.php:18
+msgctxt "Label for the Events, customized for the Navigation"
+msgid "Trainings"
+msgstr ""
+
+#: tribe/tickets/v2/rsvp/actions/rsvp_modal_button.php:63
+msgctxt "Label for the RSVP going button"
+msgid "Attend"
+msgstr "Teilnehmen"
+
+#: functions/registration/MedaheadRegistration.php:212
+msgid "Last name"
+msgstr "Nachname"
+
+#. Name of the template
+#: page_newsletter.php:2
+msgid "Medahead: Newsletter"
+msgstr "Uhr"
+
+#. Name of the template
+#: page_profil_rsvp.php:2
+msgid "Medahead: Reservierungen"
+msgstr ""
+
+#: config-events-calendar/views/single-event-no-mobile.php:92
+#: config-events-calendar/views/single-event-no-mobile.php:99
+#: tribe-events/modules/meta/details.php:55
+#: tribe-events/modules/meta/details.php:56
+#: tribe-events/modules/meta/details.php:59
+#: tribe-events/modules/meta/details.php:62
+#: tribe-events/pro/modules/meta/details.php:93
+msgid "o'clock"
+msgstr "Uhr"
+
+#: functions/EventSeries.php:146
+#| msgid "Organizer"
+msgid "Organizer:"
+msgstr "Veranstalter:"
+
+#: functions/registration/MedaheadRegistration.php:222
+msgid "Passwort"
+msgstr ""
+
+#: tribe/tickets-plus/v2/components/meta/text.php:81
+msgid "Please add your First Name."
+msgstr "Geben Sie bitte Ihren Vornamen ein."
+
+#: tribe/tickets/v2/rsvp/ari/form/fields/name.php:67
+msgid "Please add your Surname."
+msgstr "Geben Sie bitte Ihren Nachnamen ein."
+
+#: tribe/tickets-plus/v2/components/meta/checkbox.php:49
+#: tribe/tickets-plus/v2/components/meta/requiredcheckbox.php:36
+msgid "Please Check this Box if you want to proceed."
+msgstr "Überprüfen Sie bitte Ihre Eingabe."
+
+#: functions/registration/MedaheadRegistration.php:236
+msgid "Please wait ..."
+msgstr "Bitte warten ..."
+
+#: functions/registration/registration_helpers.php:24
+msgid "Profil"
+msgstr "Profil"
+
+#: functions/registration/MedaheadRegistration.php:232
+#: tribe/tickets/v2/rsvp/ari/form/buttons.php:38
+msgid "Register"
+msgstr "Registrierung"
+
+#: tribe/tickets/v2/rsvp/ari/form/title.php:18
+msgid "Registration:"
+msgstr "Teilnahme: "
+
+#: functions/registration/MedaheadRegistration.php:196
+msgid "Registrierung"
+msgstr "Registrierung"
+
+#. Name of the template
+#: reports/reports_page_allcourses.php:2
+msgid "Reports_ALLCOURSES"
+msgstr ""
+
+#. Name of the template
+#: reports/reports_userlist.php:2
+msgid "Reports_Userlist"
+msgstr ""
+
+#: tribe/tickets-plus/v2/components/meta/text.php:91
+msgid "Required"
+msgstr "Erforderlich"
+
+#. 1: attendee name, 2: linked attendee email, 3: date of RSVP.
+#: tribe/tickets/tickets/orders-rsvp.php:56
+#, php-format
+msgid "Reserved by %1$s (%2$s) on %3$s"
+msgstr "Reserviert von %1$s (%2$s)  am %3$s"
+
+#: tribe/tickets/v2/rsvp/ari/form/fields/name.php:56
+msgid "Surname"
+msgstr "Nachname"
+
+#: tribe-events/pro/modules/meta/details.php:114
+msgid "Time"
+msgstr "Zeit"
+
+#: tribe-events/modules/meta/details.php:86
+#: tribe-events/pro/modules/meta/details.php:55
+#| msgid "Time"
+msgid "Time:"
+msgstr "Uhrzeit:"
+
+#: config-events-calendar/views/single-event-no-mobile.php:73
+msgid "To the Registration"
+msgstr "Zur Registrierung"
+
+#: functions/registration/MedaheadRegistration.php:241
+msgid ""
+"Vielen Dank für Ihre Anmeldung zum MEDahead-Fortbildungs-Portal! Ihre Daten "
+"werden von uns bearbeitet und Sie erhalten in Kürze ein Mail mit weiteren "
+"Informationen zugesendet."
+msgstr ""
+
+#: page_profil_rsvp.php:35
+msgid "Your Reservations"
+msgstr "Ihre Reservierungen"
+
+#: tribe/tickets/v2/rsvp/ari/form/fields/email.php:56
+msgid "your@email.com"
+msgstr "Ihre@email.at"

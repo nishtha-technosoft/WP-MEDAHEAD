@@ -1,0 +1,38 @@
+
+// Resetting the position, so the header z-index works with modals
+.html_boxed #main {
+	position: relative;
+	z-index: 3;
+}
+
+#main {
+	padding-top: 140px;
+}
+
+/* LAYOUT */
+
+.responsive .boxed#top
+{
+	max-width: 100% !important;
+}
+// body
+.boxed#top
+{
+	#wrap_all {
+		margin: 0 auto;
+		max-width: 1280px;
+	}
+}
+
+/*.responsive .boxed#top, */
+.responsive.html_boxed.html_header_sticky #header,
+.responsive.html_boxed.html_header_transparency #header {
+	max-width: 1280px;
+	// max-width: 100%;
+}
+
+#wrap_all {
+	width: 100%;
+// 	position: static; /*fixes chrome 40 issue with fixed section bgs*/
+
+}

@@ -1,0 +1,29 @@
+
+
+
+/* EVENTS UPCOMING */
+.av-upcoming-events
+{
+	background-color: #F1F0F0;
+	padding: 6px 14px 6px 14px;
+
+	.av-upcoming-event-entry
+	{
+		padding: 8px 0px 8px 0px;
+		text-decoration: none;
+		&:hover {
+			text-decoration: underline;
+		}
+
+		.av-upcoming-event-image {
+			display: none;
+		}
+		h4.av-upcoming-event-title {
+			color: #e74d19;
+		}
+	}
+}
+
+
+
+

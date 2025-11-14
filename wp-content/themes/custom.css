@@ -1,0 +1,150 @@
+/* Have fun adding your style here :) - PS: At all times this file should contain a comment or a rule, otherwise opera might act buggy :( */
+
+/* General Custom CSS */
+
+.single-tribe_events .tribe-events-schedule .tribe-events-cost {
+	font-size: 1em !important;
+}
+
+.postid-3443 #execphp-2, .postid-4297 #execphp-2, .postid-6076 #execphp-2, .postid-7505 #execphp-2, .postid-11528 #execphp-2, .post-12070 #execphp-2, .postid-12291 #execphp-2, .postid-18097 #execphp-2, .postid-18740 .execphpwidget, postid-18097 .tribe-events-cal-links, .postid-20471 .execphpwidget, .postid-23535 .execphpwidget, .postid-22233 .execphpwidget, .postid-25045 .execphpwidget, .postid-23535 .execphpwidget, .kein-formular, .postid-43885 .execphpwidget, .postid-48721 .execphpwidget, .postid-48711 .execphpwidget {
+	display: none;
+}
+
+.avia-layerslider .overlay-type-extern {    
+    display: none !important;
+}
+
+.postid-880 .execphpwidget {
+	display: none;
+}
+
+
+
+
+
+.gfield_checkbox br {display:none;}
+
+.gfield_checkbox label {margin-left:0 !important;}
+
+
+
+.dashicons-image-rotate::before {
+   line-height: 40px;
+}
+
+span.dashicons {
+   display:inline-block;
+    width:10%;
+}
+
+ #tribe-bar-views {display:none;}
+
+.execphpwidget span {font-size: 12px;}
+    .execphpwidget label {font-size: 12px !important;}
+
+.gfield_checkbox input {vertical-align: top !important;}
+    .gfield_description {line-height: 18px !important; font-size: 12px !important;}
+    .gfield_description p {font-size: 12px !important; line-height: 18px !important;}
+
+#top .gform_wrapper ul li.gfield {
+    margin-bottom: 10px;
+    font-size: 12px;
+}
+
+input.gform_hidden + br {display: none;}
+
+/*
+Desktop Styles
+================================================== */
+/* Note: Add new css to the media query below that you want to only effect the desktop view of your site */
+
+@media only screen and (min-width: 768px) {
+  /* Add your Desktop Styles here */
+    
+   #tribe-events-bar #tribe-bar-form {
+    width:40% !important;
+}
+
+}
+
+
+
+/*
+Mobile Styles
+================================================== */
+/* Note: Add new css to the media query below that you want to only effect the Mobile and Tablet Portrait view  */
+
+@media only screen and (max-width: 767px) {
+  /* Add your Mobile Styles here */
+    /*.responsive {
+        padding-top:35px !important;
+    } */
+    
+    h1 {
+        font-size:1.7em;
+    }
+    
+    h2 {
+        font-size:1.5em;
+    }
+    
+    header a img{
+	display:none;
+}
+    
+.responsive #top #wrap_all #main{
+    padding-top: 40px !important;
+    margin: 0;
+}
+  
+    h2.tribe-events-page-title {
+        font-size:1.1em !important;
+        padding-top: 20px !important;
+    }
+    
+    .main_color .tribe-events-sub-nav li a {
+        color:#fff !important;
+        font-size:0.8em;
+    }
+    
+   .tribe-clearfix #tribe_events_filters_wrapper.tribe-events-filters-vertical {
+    margin-top: 47px !important;
+}
+    
+    #tribe-events-bar #tribe-bar-form {
+    background: #E7E7E7 !important;
+    width:100% !important;
+}
+    
+#top.single-tribe_events .tribe-events-single-event-title {
+    font-size: 18px !important;
+
+}
+    
+    .execphpwidget h3 {font-size: 16px;}
+    
+    
+    .gform_footer br {display:none;}
+    .gform_wrapper input:not([type="radio"]):not([type="checkbox"]):not([type="image"]):not([type="file"]) {
+    line-height: 1 !important;
+        
+    }
+    
+    div.tribe_events {
+        display: flex;
+        flex-direction: column-reverse;
+    }
+    
+    .av-single-event-meta-bar {
+        margin-bottom:20px;
+    }
+
+
+}
+
+
+
+
+
+
+

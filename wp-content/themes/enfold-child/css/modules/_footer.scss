@@ -1,0 +1,118 @@
+
+/*FOOTER*/
+
+#footer
+{
+	background-image: url("../../../../wp-content/uploads/bg_footer.jpg");
+	background-repeat: repeat-x;
+	background-color: var(--wp--preset--color--white);
+	p
+	{
+		color: $greyedtext;
+	}
+	a {
+		color: var(--tec-color-accent-primary);
+		text-decoration: none;
+	}
+}
+
+
+/* Note: Add new css to the media query below that you want to only effect the desktop view of your site */
+
+@media only screen and (min-width: 768px) {
+	#footer .container > div:first-child {
+		width: 50%;
+	}
+	#footer .container > div:nth-child(3) {
+		float: right;
+		text-align: right;
+	}
+	#footer div .av_one_half{
+		margin-left:0;
+	}
+
+	#footer #text-2{
+		display:flex;
+		justify-content:flex-end;
+		flex-wrap:wrap;
+	}
+	#block-3{
+		margin-left:-100% !important;
+	}
+} // min-width: 768px
+
+
+.logo-footer {
+	display:flex !important;
+	flex-wrap:wrap;
+	margin-top:50px;
+}
+
+.logo-footer-left, .logo-footer-right{
+	width:50%;
+	display:flex;
+	align-items:center;
+}
+
+.logo-footer-left a:first-child img{
+	padding-right:8%
+}
+.logo-footer-right{
+	padding-left:10%
+}
+.logo-footer-right img{
+	padding-left:20%
+}
+
+.logo-footer img{
+	max-width:100%;
+	height:auto !important;
+}
+
+.logo-footer-left > img{
+	width:50%;
+	height:auto !important
+}
+
+@media(max-width: 767px){
+	.logo-footer-left, .logo-footer-right{
+		width:100%;
+		justify-content:center;
+	}
+
+	.logo-footer-right{
+		padding-left:0%;
+		padding-top:15px;
+	}
+	.logo-footer-right img{
+		padding:0 15px;
+		max-width:130px
+	}
+
+	#footer #block-3, #footer #text-2, #footer #text-5{
+		margin:0;
+		display:flex;
+		justify-content:center;
+	}
+
+	#footer #block-2{
+		display:none;
+	}
+}
+
+@media(max-width: 600px){
+	.logo-footer-left, .logo-footer-right{
+		flex-wrap:wrap;
+	}
+
+	.logo-footer-left a, .logo-footer-right a{
+		width:50%;
+		margin-bottom:10px;
+		text-align:center;
+	}
+
+	.logo-footer-left > img{
+		margin:auto;
+		max-width:100px;
+	}
+}

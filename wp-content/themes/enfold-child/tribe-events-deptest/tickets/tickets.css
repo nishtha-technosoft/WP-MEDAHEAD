@@ -1,0 +1,12 @@
+#top.tribe-theme-enfold.single-tribe_events .av-single-event-meta-bar-inner {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 20px;
+    position: relative;
+    /* border: 1px solid;*/
+}
+.entry .entry-content .event-tickets .tribe-tickets__attendee__fields__footer_checkout-button.tribe-common-c-btn:disabled, .entry .entry-content .event-tickets .tribe-tickets__tickets-buy.tribe-common-c-btn:disabled, .event-tickets .tribe-tickets__attendee__fields__footer_checkout-button.tribe-common-c-btn:disabled, .event-tickets .tribe-tickets__tickets-buy.tribe-common-c-btn:disabled {
+    background-color: #0d1344 !important;
+    color: var(--tec-color-text-disabled) !important;
+    cursor: not-allowed !important;
+}

@@ -1,0 +1,303 @@
+# Translation of Filter Bar in German
+# This file is distributed under the same license as the Filter Bar package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2017-10-07 00:15+0200\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Poedit 2.0.3\n"
+"Project-Id-Version: Filter Bar\n"
+"POT-Creation-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: de_DE\n"
+
+#: src/Tribe/View.php:391
+msgid "Organizers"
+msgstr "Veranstalter"
+
+#: src/Tribe/View.php:416
+msgid "Featured Events"
+msgstr "Hervorgehobene Veranstaltungen"
+
+#: src/Tribe/Filters/Featured_Events.php:43
+msgid "Show featured events only"
+msgstr "Nur hervorgehobene Veranstaltungen anzeigen"
+
+#: src/Tribe/View.php:372
+msgid "Event Category"
+msgstr "Fachrichtung"
+
+#: src/Tribe/View.php:387
+msgid "Venues"
+msgstr "Veranstaltungsorte"
+
+#: src/Tribe/View.php:403
+msgid "Country"
+msgstr "Land"
+
+#: src/Tribe/View.php:407
+msgid "City"
+msgstr "Stadt"
+
+#: src/Tribe/View.php:411
+msgid "State/Province"
+msgstr "Bundesland/Provinz/Kanton"
+
+#: src/Tribe/Filters/Cost.php:74
+msgid "\"%s\" or empty or set to zero"
+msgstr "\"%s\" oder leer oder auf Null setzen"
+
+#: src/Tribe/Filters/Cost.php:75
+msgid "Used as the identifier for free Events"
+msgstr "Wird als Kennzeichen für kostenlose Veranstaltungen verwendet"
+
+#: src/Tribe/Filters/Cost.php:89
+msgctxt "Used as the identifier for free Events"
+msgid "Free"
+msgstr "Kostenlos"
+
+#: src/Tribe/Filters/Cost.php:101
+msgid "Other"
+msgstr "Weitere Angaben"
+
+#: src/Tribe/Filters/Additional_Field.php:68
+msgctxt "additional fields filter logic setting"
+msgid "Match all"
+msgstr "Matche alle"
+
+#: src/Tribe/Filters/Additional_Field.php:74
+msgctxt "additional fields filter logic setting"
+msgid "Match any"
+msgstr "Matche beliebige"
+
+#: src/Tribe/Filters/Additional_Field.php:78
+msgctxt "additional fields filter logic setting"
+msgid "Logic:"
+msgstr "Logik:"
+
+#. Plugin Name of the plugin/theme
+msgid "The Events Calendar: Filter Bar"
+msgstr "The Events Calendar: Filter Bar"
+
+#. Description of the plugin/theme
+msgid "Creates an advanced filter panel on the frontend of your events list views."
+msgstr "Zeigt einen erweiterten Filter im Frontend in der Veranstaltungsübersicht an."
+
+#. Author of the plugin/theme
+msgid "Modern Tribe, Inc."
+msgstr "Modern Tribe, Inc."
+
+#. Author URI of the plugin/theme
+msgid "http://m.tri.be/25"
+msgstr "http://m.tri.be/25"
+
+#: src/Tribe/Filter.php:201
+msgid "Select"
+msgstr "Auswahl"
+
+#: src/Tribe/Filter.php:235
+msgid "No items match"
+msgstr "Keine passenden Treffer gefunden"
+
+#: src/Tribe/Filter.php:236
+msgid "Select an Item"
+msgstr "Wähle ein Objekt"
+
+#: src/Tribe/Filter.php:490
+msgid "Title: %s"
+msgstr "Titel: %s"
+
+#: src/Tribe/Filter.php:508
+msgid "Type: %s %s %s"
+msgstr "Verwende: %s %s %s"
+
+#: src/Tribe/Filter.php:512
+msgid "Dropdown"
+msgstr "Aufklappmenü"
+
+#: src/Tribe/Filter.php:517 src/Tribe/Filters/Cost.php:64
+msgid "Checkboxes"
+msgstr "Checkboxen"
+
+#: src/Tribe/Filter.php:522
+msgid "Autocomplete"
+msgstr "Autovervollständigen"
+
+#: src/Tribe/Filters/Cost.php:55
+msgid "Type: %s %s"
+msgstr "Auswahl: %s %s"
+
+#: src/Tribe/Filters/Cost.php:59
+msgid "Range Slider"
+msgstr "Slider"
+
+#: src/Tribe/Filters/Cost.php:69
+msgid "Events are considered free when cost field is: %s %s"
+msgstr "Veranstaltungen werden als kostenlos angezeigt, wenn das Eintrittsfeld %s %s ist."
+
+#: src/Tribe/Filters/Cost.php:81
+msgid "Only when set to zero"
+msgstr "nur wenn es \"0\" (Null) enthält"
+
+#: src/Tribe/Filters/Cost.php:105
+msgid "Free"
+msgstr "gratis"
+
+#: src/Tribe/Filters/Day_Of_Week.php:12
+msgid "Sunday"
+msgstr "Sonntag"
+
+#: src/Tribe/Filters/Day_Of_Week.php:13
+msgid "Monday"
+msgstr "Montag"
+
+#: src/Tribe/Filters/Day_Of_Week.php:14
+msgid "Tuesday"
+msgstr "Dienstag"
+
+#: src/Tribe/Filters/Day_Of_Week.php:15
+msgid "Wednesday"
+msgstr "Mittwoch"
+
+#: src/Tribe/Filters/Day_Of_Week.php:16
+msgid "Thursday"
+msgstr "Donnerstag"
+
+#: src/Tribe/Filters/Day_Of_Week.php:17
+msgid "Friday"
+msgstr "Freitag"
+
+#: src/Tribe/Filters/Day_Of_Week.php:18
+msgid "Saturday"
+msgstr "Samstag"
+
+#: src/Tribe/Filters/Time_Of_Day.php:12
+msgid "All Day"
+msgstr "Ganztags"
+
+#: src/Tribe/Filters/Time_Of_Day.php:13
+msgid "Morning"
+msgstr "Morgen"
+
+#: src/Tribe/Filters/Time_Of_Day.php:14
+msgid "Afternoon"
+msgstr "Nachmittag"
+
+#: src/Tribe/Filters/Time_Of_Day.php:15
+msgid "Evening"
+msgstr "Abend"
+
+#: src/Tribe/Filters/Time_Of_Day.php:16
+msgid "Night"
+msgstr "Nacht"
+
+#: src/Tribe/Settings.php:39 src/Tribe/Settings.php:97
+msgid "Filters"
+msgstr "Filter"
+
+#: src/Tribe/Settings.php:101
+msgid "The settings below allow you to enable or disable front-end event filters. Uncheck the box to hide the filter. Drag and drop active filters to re-arrange them."
+msgstr "Die folgenden Einstellungen aktivieren und deaktivieren die Veranstaltungsfilter im Frontend. Den Haken entfernen, um die Filter zu verbergen. Die Reihenfolge kann per Drag & Drop angepasst werden."
+
+#: src/Tribe/Settings.php:102
+msgid "Expand an active filter to edit the label and choose from a subset of input types (dropdown, select, range slider, checkbox and radio)."
+msgstr "Den aktiven Filter aufklappen, um den Titel zu bearbeiten und einen geeigneten Eingabetyp zu wählen (Dropdown Menü, Auswahl Menü, Slider, Checkbox und Radiobutton)."
+
+#: src/Tribe/Settings.php:114
+msgid "Filters Layout"
+msgstr "Filter Darstellung"
+
+#: src/Tribe/Settings.php:117
+msgid "Vertical"
+msgstr "vertikal"
+
+#: src/Tribe/Settings.php:118
+msgid "Horizontal"
+msgstr "horizontal"
+
+#: src/Tribe/Settings.php:124
+msgid "Filters Default State"
+msgstr "Filter Standardauswahl"
+
+#: src/Tribe/Settings.php:127
+msgid "Closed"
+msgstr "Verbergen"
+
+#: src/Tribe/Settings.php:128
+msgid "Open"
+msgstr "Anzeigen"
+
+#: src/Tribe/Settings.php:151
+msgid "Filter Bar"
+msgstr "Filterleiste"
+
+#: src/Tribe/View.php:377
+msgid "Cost (%s)"
+msgstr "Preis (%s)"
+
+#: src/Tribe/View.php:383
+msgid "Tags"
+msgstr "Tags"
+
+#: src/Tribe/View.php:395
+msgid "Day"
+msgstr "Tag"
+
+#: src/Tribe/View.php:399
+msgid "Time"
+msgstr "Uhrzeit"
+
+#: src/admin-views/settings-field-active-filters.php:7
+msgid "Active Filters"
+msgstr "Aktive Filter"
+
+#: src/admin-views/settings-field-available-filters.php:8
+msgid "Available Filters"
+msgstr "Verfügbare Filter"
+
+#: src/views/filter-bar/filter-view-horizontal.php:25
+#: src/views/filter-bar/filter-view-vertical.php:29
+msgid "Narrow Your Results"
+msgstr "Ergebnisse einschränken"
+
+#: src/views/filter-bar/filter-view-horizontal.php:27
+#: src/views/filter-bar/filter-view-horizontal.php:39
+#: src/views/filter-bar/filter-view-vertical.php:25
+msgid "Show Advanced Filters"
+msgstr "Erweiterte Filter anzeigen"
+
+#: src/views/filter-bar/filter-view-horizontal.php:27
+#: src/views/filter-bar/filter-view-horizontal.php:39
+#: src/views/filter-bar/filter-view-vertical.php:25
+#: src/views/filter-bar/filter-view-vertical.php:40
+msgid "Collapse Filters"
+msgstr "Filter verbergen"
+
+#: src/views/filter-bar/filter-view-horizontal.php:28
+#: src/views/filter-bar/filter-view-horizontal.php:40
+#: src/views/filter-bar/filter-view-vertical.php:26
+msgid "Show Filters"
+msgstr "Filter anzeigen"
+
+#: src/views/filter-bar/filter-view-horizontal.php:29
+#: src/views/filter-bar/filter-view-horizontal.php:41
+#: src/views/filter-bar/filter-view-vertical.php:37
+#: src/views/filter-bar/filter-view-vertical.php:41
+msgid "Reset Filters"
+msgstr "Filter zurücksetzen"
+
+#: src/views/filter-bar/filter-view-horizontal.php:35
+#: src/views/filter-bar/filter-view-vertical.php:35
+msgid "Submit"
+msgstr "Abschicken"
+
+#: the-events-calendar-filter-view.php:74
+msgid "The Events Calendar"
+msgstr "The Events Calendar"
+
+#: the-events-calendar-filter-view.php:75
+msgid "To begin using The Events Calendar: Filter Bar, please install the latest version of <a href=\"%s\" class=\"thickbox\" title=\"%s\">The Events Calendar</a>."
+msgstr "Um The Events Calendar: Filter Bar nutzen zu können, installiere bitte die neuste Version von <a href=\"%s\" class=\"thickbox\" title=\"%s\">The Events Calendar</a>. "

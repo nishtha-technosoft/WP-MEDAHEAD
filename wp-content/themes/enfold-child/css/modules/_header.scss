@@ -1,0 +1,33 @@
+
+#header
+{
+	position: fixed;
+	width: 100%;
+	max-width: 1280px;
+	top: 0;
+	z-index: 99;
+}
+#header a {
+	text-decoration: none;
+}
+/* HEADER*/
+#header .widget {
+	left: 96%;
+	padding-top: 40px;
+	margin-right: -100px;
+	position: absolute;
+	top: 0;
+	transform: translate(-96%);
+	z-index: 999;
+}
+
+/* widget */
+#rev-slider-widget-3,
+#media_image-3
+{
+	clear: both;
+	float: none;
+	padding: 0;
+	position: relative ;
+	// margin: -50px -50px 50px -50px ;
+}
